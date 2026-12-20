@@ -6,3 +6,5 @@ The Osyncar operating system for both Osyncar Devices and Android devices that h
 
 OsynOS is built on the Linux Kernel (along with Android), which is how it can replace Android and Raspberry Pi OS on certain devices.
 
+The operating system iself is written in Go so is easy to develop whilst still being suitable for a proper OS.
+
